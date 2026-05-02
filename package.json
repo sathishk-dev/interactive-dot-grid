@@ -14,6 +14,15 @@
     "vanilla-js"
   ],
   "license": "MIT",
+  "author": "sathishk-dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sathishk-dev/interactive-dot-grid.git"
+  },
+  "homepage": "https://github.com/sathishk-dev/interactive-dot-grid#readme",
+  "bugs": {
+    "url": "https://github.com/sathishk-dev/interactive-dot-grid/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
