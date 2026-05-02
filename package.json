@@ -1,6 +1,6 @@
 {
   "name": "interactive-dot-grid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lightweight, zero-dependency interactive dot grid background animation. Dots are hidden by default and brighten up near the cursor.",
   "keywords": [
     "animation",
