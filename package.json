@@ -19,7 +19,7 @@
     "type": "git",
     "url": "git+https://github.com/sathishk-dev/interactive-dot-grid.git"
   },
-  "homepage": "https://github.com/sathishk-dev/interactive-dot-grid#readme",
+  "homepage": "https://sathishk-dev.github.io/interactive-dot-grid/",
   "bugs": {
     "url": "https://github.com/sathishk-dev/interactive-dot-grid/issues"
   },
@@ -45,7 +45,7 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "prepublishOnly": "npm run build",
-    "demo": "npm run build && http-server -o /demo/index.html -c-1"
+    "demo": "http-server -o /docs/index.html -c-1"
   },
   "devDependencies": {
     "http-server": "^14.1.1",
