@@ -1,0 +1,52 @@
+{
+  "name": "interactive-dot-grid",
+  "version": "0.1.0",
+  "description": "Lightweight, zero-dependency interactive dot grid background animation. Dots are hidden by default and brighten up near the cursor.",
+  "keywords": [
+    "animation",
+    "background",
+    "canvas",
+    "cursor",
+    "interactive",
+    "dots",
+    "grid",
+    "hover",
+    "vanilla-js"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "unpkg": "./dist/index.global.js",
+  "jsdelivr": "./dist/index.global.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build",
+    "demo": "npm run build && http-server -o /demo/index.html -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
